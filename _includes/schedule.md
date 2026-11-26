@@ -47,17 +47,17 @@
     <tr>
       <td style="border:1px solid #ddd; padding:6px;">13:30 - 14:15</td>
       <td style="border:1px solid #ddd; padding:6px;">CENG211</td>
+      <td style="border:1px solid #ddd; padding:6px;"></td>
+      <td style="border:1px solid #ddd; padding:6px;"></td>
       <td style="border:1px solid #ddd; padding:6px;">Berkay Arda (MSc)</td>
-      <td style="border:1px solid #ddd; padding:6px;"></td>
-      <td style="border:1px solid #ddd; padding:6px;"></td>
       <td style="border:1px solid #ddd; padding:6px;"></td>
     </tr>
     <tr>
       <td style="border:1px solid #ddd; padding:6px;">14:30 - 15:15</td>
       <td style="border:1px solid #ddd; padding:6px;">CENG211</td>
+      <td style="border:1px solid #ddd; padding:6px;"></td>
+      <td style="border:1px solid #ddd; padding:6px;"></td>
       <td style="border:1px solid #ddd; padding:6px;">Tural Haciyev (MSc)</td>
-      <td style="border:1px solid #ddd; padding:6px;"></td>
-      <td style="border:1px solid #ddd; padding:6px;"></td>
       <td style="border:1px solid #ddd; padding:6px;"></td>
     </tr>
     <tr>
