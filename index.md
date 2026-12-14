@@ -25,4 +25,6 @@ I have received my B.S., M.S. and Ph.D. degrees from the [Department of Computer
 
 {% include_relative _includes/academic_services.md %}
 
+{% include_relative _includes/supervised_theses.md %}
+
 {% include_relative _includes/research.md %}
