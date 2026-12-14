@@ -3,22 +3,48 @@
 
 @import "minimal-light";
 
-.wrapper {
-  width: 1200px;
-}
-
-section {
-  width: 890px;
-}
-
 body {
-    padding: 1rem;
+  padding: 1rem;
+}
+
+/* wide layout only where it actually fits (1200px + body padding) */
+@media (min-width: 1240px) {
+  .wrapper { width: 1200px; }
+  section  { width: 890px; }
 }
 
 .spacer {
-    height: 3rem;
+  height: 3rem;
 }
 
 .bibbase_amazon {
-    display: none;
+  display: none;
+}
+
+/* ---------- mobile fixes ---------- */
+
+/* long titles, URLs, DOIs wrap instead of widening the page */
+section p, section li, section a, section td, section h2, section h4 {
+  overflow-wrap: break-word;
+  word-break: break-word;
+}
+
+section img, section iframe, section video {
+  max-width: 100%;
+}
+
+@media (max-width: 720px) {
+  body { padding: 0.5rem; }
+
+  /* publication teasers are fixed at 270x123px in publications.css */
+  .publications ol.bibliography li .teaser {
+    width: 100%;
+    max-width: 270px;
+    height: auto;
+    aspect-ratio: 270 / 123;
+    margin-left: 0;
+  }
+  .publications ol.bibliography li .abbr {
+    height: auto;
+  }
 }
